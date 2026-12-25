@@ -302,36 +302,3 @@ Kelas     : [CE-07-02]
 Program Studi : Teknik Komputer
 Institusi : Telkom University Surabaya
 
-## 13. Video Demonstrasi
-
-Link Video Demo:
-
-[Masukkan tautan video setelah selesai direkam]
-```
-
-## 2. Setelah memasukkan kode
-
-Tekan `Ctrl + S`.
-
-Kemudian klik kanan pada file `README.md`, lalu pilih **Open Preview** agar kamu bisa melihat tampilannya sebagai dokumen Markdown.
-
-<box border radius="lg" padding={3} gap={2}>
-  <title size="lg">Checklist README</title>
-  - [ ] Seluruh isi berhasil ditempel.
-  - [ ] File tersimpan.
-  - [ ] Nama, NIM, dan kelas sudah diisi.
-  - [ ] Struktur folder sesuai proyek.
-  - [ ] Petunjuk menjalankan program sudah sesuai.
-  - [ ] Tautan video demo diisi setelah video tersedia.
-</box>
-
-**Catatan penting:** periksa kembali `requirements.txt` dan pastikan berisi:
-
-```text
-pygame-ce==2.5.9
-matplotlib
-```
-
-README ini sudah mengikuti kebutuhan dokumentasi pada modul dosen. Jangan lupa mengisi identitas mahasiswa sebelum pengumpulan.
-
-Setelah README selesai.
