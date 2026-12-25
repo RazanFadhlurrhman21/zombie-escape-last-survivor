@@ -296,9 +296,9 @@ Implementasi program diuji menggunakan lingkungan Python dan Pygame. Mahasiswa b
 
 ## 12. Identitas Mahasiswa
 
-Nama      : [Isi Nama]
-NIM       : [Isi NIM]
-Kelas     : [Isi Kelas]
+Nama      : [Razan Fadhlurrahman Putra Zalman]
+NIM       : [101102400041]
+Kelas     : [CE-07-02]
 Program Studi : Teknik Komputer
 Institusi : Telkom University Surabaya
 
@@ -334,4 +334,4 @@ matplotlib
 
 README ini sudah mengikuti kebutuhan dokumentasi pada modul dosen. Jangan lupa mengisi identitas mahasiswa sebelum pengumpulan.
 
-Setelah README selesai, langkah berikutnya adalah membuat **laporan resmi 5–8 halaman dengan format cover dan susunan Bab I sampai Bab V dari template dosen**.
+Setelah README selesai.
